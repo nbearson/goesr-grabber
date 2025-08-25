@@ -7,5 +7,6 @@ dependencies:
   - boto3
   - rich
   - pyinstaller
+  - pytest
 #  - netcdf4
 #  - pip
