@@ -46,7 +46,7 @@ jobs:
           pyinstaller goesrgrabber/goesrgrabber.py
 
       - name: Upload a Build Artifact
-        uses: actions/upload-artifact@v3.1.0
+        uses: actions/upload-artifact@v4
         with:
           # Artifact name
           name: goesr-grabber-${{ matrix.os }}-${{ matrix.architecture }}-py${{ matrix.python }}
